@@ -1,5 +1,5 @@
 ### Hi there, I'm Suneet Panigrahi 👋
-
+ 
 <a href="https://suneet25.github.io/">
   <img align="center" src="https://img.shields.io/badge/Portfolio-18A303?style=for-the-badge&logo=ionic&logoColor=white" alt="Portfolio" />
 </a>
@@ -9,33 +9,30 @@
 <a href="https://www.linkedin.com/in/suneetpanigrahi25/">
   <img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-
 ---
-
+ 
 ## Frontend Developer building fast, scalable web apps ⚡
-
+ 
 - 💼 Frontend Developer with **3 years** of experience, based in Bengaluru.
 - 🚆 Working on **eCatering**, a high-traffic food ordering platform for trains, and the **Karnataka Tourism** admin portal.
 - 🚀 Recently shipped **eCatering Assist**, **Firebase custom signals** for targeted rollouts, and **runtime `.env` configuration** for build-once deployments.
 - ⚙️ Led a **Next.js migration** to the latest version (25–30% faster) and built **Universal Search** and an **LRU cache** layer.
 - 💬 Ask me about React, Next.js, Tailwind CSS, Zustand, TanStack and frontend performance.
-
 <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="40"><em><b>I love networking with people</b>, so if you want to say <b>hi, I'll be happy to meet you!</b> :blush:</em>
-
+ 
 ---
-
+ 
 <!----------------------------------- Profile View Section ------------------------------------>
-
+ 
 <p align="left">
     <a href="https://github.com/Suneet25">
         <img src="https://komarev.com/ghpvc/?username=Suneet25&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
     </a>
 </p>
-
 <!----------------------------------- Tech Stack Section ------------------------------------>
-
+ 
 <h2><i>Tech Stack</i></h2>
-
+ 
 <h4>Frontend</h4>
 <p>
     <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="nextjs" />
@@ -46,7 +43,6 @@
     <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="css3" />
     <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="tailwind" />
 </p>
-
 <h4>State, Data &amp; Services</h4>
 <p>
     <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge" alt="zustand" />
@@ -55,7 +51,6 @@
     <img src="https://img.shields.io/badge/REST_APIs-0A66C2?style=for-the-badge" alt="rest-apis" />
     <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="firebase" />
 </p>
-
 <h4>Tools &amp; Workflow</h4>
 <p>
     <img src="https://img.shields.io/badge/Git-f44d27?style=for-the-badge&logo=git&logoColor=white" alt="git" />
@@ -66,7 +61,6 @@
     <img src="https://img.shields.io/badge/Huly-1F1F1F?style=for-the-badge" alt="huly" />
     <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white" alt="postman" />
 </p>
-
 <h4>Also worked with</h4>
 <p>
     <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="nodejs" />
@@ -76,26 +70,27 @@
     <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="bootstrap" />
 </p>
 <br>
-
 ---
-
+ 
 ### Desktop Environment:
-
+ 
 <code><img height="50" src="https://raw.githubusercontent.com/sachinverma53121/sachinverma53121/master/icons/slack.png"></code>
 <code><img height="50" src="https://raw.githubusercontent.com/sachinverma53121/sachinverma53121/master/icons/vsc.png"></code>
 <code><img height="50" src="https://raw.githubusercontent.com/sachinverma53121/sachinverma53121/master/icons/win10.png"></code>
-
+ 
 ---
-
-<p display="flex" align="center">
-<img alt="Suneet25's Top Languages Stats"  src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suneet25&hide=smalltalk&theme=algolia&layout=compact" width="400" />
-
+ 
+<p align="center">
   <a href="https://github.com/Suneet25?tab=repositories">
-    <img width="400" height="auto"  alt="Suneet's github stats" 
-         src="https://github-readme-stats.vercel.app/api?username=Suneet25&show_icons=true&theme=algolia&count_private=true" />
+    <img height="180" alt="Suneet's GitHub stats"
+         src="https://github-readme-stats.vercel.app/api?username=Suneet25&show_icons=true&theme=algolia&count_private=true&hide_border=true&border_radius=10" />
   </a>
-  
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Suneet25&hide=smalltalk&theme=algolia&layout=compact" alt="Suneet25's GitHub streak" />
+  <img height="180" alt="Suneet's top languages"
+       src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suneet25&layout=compact&langs_count=6&theme=algolia&hide_border=true&border_radius=10" />
 </p>
-
+<p align="center">
+  <img height="180" alt="Suneet's GitHub streak"
+       src="https://github-readme-streak-stats.herokuapp.com/?user=Suneet25&theme=algolia&hide_border=true&border_radius=10" />
+</p>
 ---
+ 
